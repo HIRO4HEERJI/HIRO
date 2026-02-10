@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="2D pink and white teddy bear illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff5fb" />
+      <stop offset="100%" stop-color="#ffe7f4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)" />
+
+  <!-- Ears -->
+  <circle cx="158" cy="140" r="72" fill="#f7a8cf" />
+  <circle cx="354" cy="140" r="72" fill="#f7a8cf" />
+  <circle cx="158" cy="140" r="38" fill="#ffffff" opacity="0.95" />
+  <circle cx="354" cy="140" r="38" fill="#ffffff" opacity="0.95" />
+
+  <!-- Head -->
+  <circle cx="256" cy="215" r="140" fill="#f9b9d9" />
+
+  <!-- Muzzle -->
+  <ellipse cx="256" cy="258" rx="86" ry="70" fill="#ffffff" />
+
+  <!-- Eyes -->
+  <circle cx="216" cy="214" r="10" fill="#2f2f38" />
+  <circle cx="296" cy="214" r="10" fill="#2f2f38" />
+  <circle cx="212" cy="210" r="3" fill="#ffffff" />
+  <circle cx="292" cy="210" r="3" fill="#ffffff" />
+
+  <!-- Nose -->
+  <ellipse cx="256" cy="246" rx="15" ry="11" fill="#ff7db5" />
+
+  <!-- Mouth -->
+  <path d="M256 256 C250 272 236 278 224 278" fill="none" stroke="#8f5d74" stroke-width="5" stroke-linecap="round" />
+  <path d="M256 256 C262 272 276 278 288 278" fill="none" stroke="#8f5d74" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Body -->
+  <ellipse cx="256" cy="390" rx="118" ry="95" fill="#f9b9d9" />
+  <ellipse cx="256" cy="402" rx="64" ry="54" fill="#ffffff" />
+
+  <!-- Arms -->
+  <ellipse cx="140" cy="362" rx="42" ry="56" fill="#f7a8cf" transform="rotate(-22 140 362)" />
+  <ellipse cx="372" cy="362" rx="42" ry="56" fill="#f7a8cf" transform="rotate(22 372 362)" />
+
+  <!-- Feet -->
+  <ellipse cx="198" cy="472" rx="47" ry="29" fill="#f7a8cf" />
+  <ellipse cx="314" cy="472" rx="47" ry="29" fill="#f7a8cf" />
+  <ellipse cx="198" cy="472" rx="23" ry="14" fill="#ffffff" opacity="0.95" />
+  <ellipse cx="314" cy="472" rx="23" ry="14" fill="#ffffff" opacity="0.95" />
+
+  <!-- Blush -->
+  <ellipse cx="174" cy="250" rx="18" ry="10" fill="#ff9dc7" opacity="0.55" />
+  <ellipse cx="338" cy="250" rx="18" ry="10" fill="#ff9dc7" opacity="0.55" />
+</svg>
